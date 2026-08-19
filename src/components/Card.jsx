@@ -3,14 +3,8 @@ function Card({
   name,
   username,
   email,
-  age,
-  gender,
-  department,
   country,
   phone,
-  active,
-  newsletter,
-  skills,
 }) {
   return (
     <div className="card">
